@@ -178,9 +178,9 @@ def build_ephemeral_site():
         <div class="countdown-label">Until site reset at midnight UTC</div>
     </div>
 
-    <footer>
+       <footer>
         <p>🔍 Source: SEC EDGAR Database • Updates every 4 hours</p>
-        <p>📊 Target companies: {", ".join(sorted(set(f["ticker"] for f in filings)) or ["NVDA", "MSFT", "GOOGL", "AMD", "SNOW", "CRM", "NOW", "PANW", "CRWD", "ZS"])}</p>
+        <p>📊 Targeting 53+ AI/Cloud/Security tech companies including: NVDA, MSFT, GOOGL, META, AMD, AMZN, AAPL, CRM, SNOW, ADBE</p>
         <p>⚡ Built with Python + GitHub Actions + Netlify • No database, no tracking</p>
         <p>⚠️ Not financial advice • Data may be delayed • Always verify with official sources</p>
     </footer>
